@@ -1,0 +1,41 @@
+import os , requests , time , random
+# = = = = = = = = = = = = 
+
+Z =  \033[1;31m  #احمر
+X =  \033[1;33m  #اصفر
+Z1 =  \033[2;31m  #احمر ثاني
+F =  \033[2;32m  #اخضر
+A =  \033[2;34m #ازرق
+C =  \033[2;35m  #وردي
+B =  \033[2;36m #سمائي
+Y =  \033[1;34m  #ازرق فاتح
+
+# = = = = = = = = = = = =
+ID=input(A+"𝙴𝙽𝚃𝙰𝚁 𝙸𝙳 ➪  "+C)
+print(C+"=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=")
+tok=input(B+"𝙴𝙽𝚃𝙰𝚁 𝚃𝙾𝙺𝙴𝙽 ➪  "+C)
+print(C+"=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=")
+abc= ABCDEFGHIJKLMNOPQRSTUVWXYZ_1234567890 
+abc1 = ABCDEFGHIJKLMNOPQRSTUVWXYZ 
+while True:
+        v1 = str(  .join((random.choice(abc1) for i in range(1))))
+        v2 = str(  .join((random.choice(abc) for i in range(1))))
+        v3 = str(  .join((random.choice(abc) for i in range(1))))
+        user1 = (v1+v2+v3+ _bot )
+        user2 = (v1+v2+v3+ bot )
+        user3 = (v1+v1+v2+v2+ bot )
+        user4 = (v1+v2+v2+v1+ bot )
+        hamo010 = (user1, user2, user3, user4)
+        user = random.choice(hamo010)
+        url = requests.get(f https://t.me/{user} ).text
+        if  tgme_username_link  in url:
+            requests.get(f"""https://api.telegram.org/bot{tok}/sendMessage?chat_id={ID}&text=ʜɪ ᴘʀᴏ ᴘᴀᴛʀᴇᴋ ɴᴇᴡ ᴜᴤᴇʀ
+‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌
+𝑈𝑆𝐸𝑅 ➪ @{user}
+‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌=‌
+𝐁𝐘 ➪ @D_C_D_D""")
+            print(F+ DonE UseR :  +user)
+        else:
+            print(Z+ ErrOR UseR :  +user)
+
+---------------------------
